@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: >-
+  Playful formalization of the F-series: F15 topological coupling plus F16-F22 plum-blossom numerology as pure math, 35 theorems, pure core Lean 4.36, zero sorry.
+authors:
+  - alias: Boldmadman
+title: oracle — the F-series in pure core Lean
+version: 1.0.0
+date-released: "2026-12-21"
+license: MIT
+repository-code: "https://github.com/Boldmadman/oracle"

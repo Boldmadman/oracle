@@ -88,3 +88,6 @@ the world — and here the source disagrees with itself.
 ## License
 
 MIT
+
+
+License: MIT. To cite, see CITATION.cff (the "Cite this repository" button).
